@@ -1,0 +1,12 @@
+{
+  "uuid": "killtask@manor7777.github.io",
+  "name": "Kill Task",
+  "description": "Adds a 'Kill Task' item to the right-click menu of apps in the dock/dash. Force-kills the app and all of its child processes without a password.",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ],
+  "version-name": "1.0",
+  "url": "https://github.com/manor7777/killtask"
+}
